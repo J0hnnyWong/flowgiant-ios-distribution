@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex">
-<title>安装 Tooast 1.2.0 · iOS 测试版</title>
-<meta name="description" content="在已登记的 iPhone 或 iPad 上用 Safari 安装 Tooast 1.2.0。需要 iOS 17 或更高版本。">
-<link rel="icon" href="icon.png?b=202612121533">
-<link rel="apple-touch-icon" href="icon.png?b=202612121533">
+<title>安装 Tooast 1.2.1 · iOS 测试版</title>
+<meta name="description" content="在已登记的 iPhone 或 iPad 上用 Safari 安装 Tooast 1.2.1。需要 iOS 17 或更高版本。">
+<link rel="icon" href="icon.png?b=202612121611">
+<link rel="apple-touch-icon" href="icon.png?b=202612121611">
 <style>
 :root {
   --paper: #f7f6f1; --card: #fff; --ink: #201f1c; --dim: #655f55;
@@ -138,20 +138,20 @@ code { font-size:13px; word-break:break-all }
   <div class="ticket">
     <div class="offer">
       <div class="identity">
-        <img class="icon" alt="" width="104" height="104" src="icon.png?b=202612121533">
+        <img class="icon" alt="" width="104" height="104" src="icon.png?b=202612121611">
         <div><h1>Tooast</h1><p class="edition">iOS 测试版 · 开发签名</p></div>
       </div>
       <dl class="stats">
-        <div><dt>当前版本</dt><dd>1.2.0</dd></div>
+        <div><dt>当前版本</dt><dd>1.2.1</dd></div>
         <div><dt>安装包</dt><dd>15.8 MB</dd></div>
         <div><dt>系统要求</dt><dd>iOS 17+</dd></div>
       </dl>
       <div class="actions">
-        <a class="action" id="install" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fj0hnnywong.github.io%2Fflowgiant-ios-distribution%2Finstall-202612121533.xml">
+        <a class="action" id="install" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fj0hnnywong.github.io%2Fflowgiant-ios-distribution%2Finstall-202612121611.xml">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
           安装 Tooast
         </a>
-        <button type="button" class="action" id="copy" data-landing="https://j0hnnywong.github.io/flowgiant-ios-distribution/?build=202612121533" aria-label="复制安装链接" hidden>
+        <button type="button" class="action" id="copy" data-landing="https://j0hnnywong.github.io/flowgiant-ios-distribution/?build=202612121611" aria-label="复制安装链接" hidden>
           <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg>
           <span>复制安装链接</span>
         </button>
@@ -161,7 +161,7 @@ code { font-size:13px; word-break:break-all }
       <input id="fallback" aria-label="安装链接" hidden readonly>
     </div>
     <aside class="qr">
-      <img width="194" height="194" src="qr.png?b=202612121533" alt="手机安装页二维码">
+      <img width="194" height="194" src="qr.png?b=202612121611" alt="手机安装页二维码">
       <strong>用 iPhone 相机扫码</strong>
       <p>在 Safari 中打开安装页</p>
     </aside>
@@ -169,8 +169,8 @@ code { font-size:13px; word-break:break-all }
   <div class="lower">
     <section class="notes">
       <h2><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 4l2.5 6.5L19 13l-6.5 2.5L10 22l-2.5-6.5L1 13l6.5-2.5zM19 2v6m-3-3h6"/></svg>本次更新</h2>
-      <ul><li>首页改为可搜索的工具网格，支持拖动排序、恢复默认顺序和即时中英文切换。</li><li>悬浮时钟采用实时画面，支持时区与样式调整。视频可从相册或文件导入，支持循环和静音。扫码新增相册识别。</li><li>气压计新增趋势、暂停与校准。无传感器时可手动输入气压估算海拔。调色板支持透明度预览和 PNG 导出。</li><li>剪贴板按需读取，预览不改写内容，删除前会确认并核对剪贴板是否已变化。</li><li>进制工具支持 2 至 36 进制。Base64 新增网址安全格式和反向转换。JSON 新增格式撤销、分层查看和搜索。</li><li>Markdown 新增文档搜索、查找和源码视图。加密保险箱改进密钥管理、文件分享和预览，可从外部直接打开 .tseal 文件。</li></ul>
-      <a class="inline github" href="https://github.com/J0hnnyWong/flowgiant-ios-distribution/releases/tag/v1.2.0">查看 GitHub Release <span aria-hidden="true">↗</span></a>
+      <ul><li>修复从工具返回时底部标签栏突然出现的问题。点击返回或从屏幕边缘滑回时，标签栏随主页一起移动，取消侧滑会留在当前工具。</li><li>设置页的 Follow System 在小屏上也能完整显示。字号较大时，语言和版本信息会自动调整布局。</li><li>在设置中切换中文、英文或跟随系统时，顶部标题同步更新。</li></ul>
+      <a class="inline github" href="https://github.com/J0hnnyWong/flowgiant-ios-distribution/releases/tag/v1.2.1">查看 GitHub Release <span aria-hidden="true">↗</span></a>
     </section>
     <section class="help">
       <h2><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.25 9a2.75 2.75 0 1 1 4 2.45c-1 .5-1.25 1-1.25 2M12 17h.01"/></svg>安装帮助</h2>
@@ -189,14 +189,14 @@ code { font-size:13px; word-break:break-all }
       </details>
       <details>
         <summary>构建信息与 IPA 下载</summary>
-        <p>Build 202612121533<br>com.johnny.flowgiant<br>开发签名 · 2027.01.07 23:17 到期（北京时间）</p>
-        <p>SHA-256<br><code>0fc60a56b7a42c9fbf2fad5be31532a19eb65acbfce66675ef49b77a62dd5f3c</code></p>
-        <p><a href="https://github.com/J0hnnyWong/flowgiant-ios-distribution/releases/download/v1.2.0/FlowGiant-b202612121533.ipa">下载 IPA 文件</a>（用于电脑安装）</p>
+        <p>Build 202612121611<br>com.johnny.flowgiant<br>开发签名 · 2027.01.07 23:17 到期（北京时间）</p>
+        <p>SHA-256<br><code>0cab07e7bd6b49d83f7f0090e04b0a57fc0a3ab7b0fafdc98d649e84b4256bd3</code></p>
+        <p><a href="https://github.com/J0hnnyWong/flowgiant-ios-distribution/releases/download/v1.2.1/FlowGiant-b202612121611.ipa">下载 IPA 文件</a>（用于电脑安装）</p>
       </details>
     </section>
   </div>
 </main>
-<footer><span>Tooast 1.2.0 · Build 202612121533</span><span>签名到期时间 2027.01.07 23:17（北京时间）</span></footer>
+<footer><span>Tooast 1.2.1 · Build 202612121611</span><span>签名到期时间 2027.01.07 23:17（北京时间）</span></footer>
 <script>
 const root = document.documentElement;
 const install = document.getElementById('install');
